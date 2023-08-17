@@ -18,6 +18,10 @@ During the mapping process, I noticed the BIOS chip also sits on the data bus, w
 
 Pin number goes from top to bottom, left to right.
 
+I used a two-part format to remind myself how signals went from the chipset to the RAM chips:
+<chip pin>-<RAM pin>
+e.g. PD44-DQ12
+
 ## Top Connector
 
 ![pin_top](https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/assets/25773768/aa7285ff-5af7-4738-b8df-5984558c60a1)
