@@ -1,4 +1,4 @@
-The RAM board is simple - it contains 2MB of SGRAM, as well as a PLCC-32 socket for a modern flash/EEPROM chip.
+The DIY RAM board is simple - it contains 2MB of SGRAM, as well as an optinal PLCC-32 socket for modern flash/EEPROM BIOS chip.
 
 # Parts
 - PCB (4-layer, 1.6mm) - [Gerber File](https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/blob/main/KiCAD/gerbers/Compaq%20S3%20Virge%20GX%20VRAM%20Addon%20Board.zip)
