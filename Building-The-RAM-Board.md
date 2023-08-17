@@ -4,6 +4,7 @@ The RAM board is simple - it contains 2MB of SGRAM, as well as a PLCC-32 socket 
 - PCB (4-layer, 1.6mm) - [Gerber File](https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/blob/main/KiCAD/gerbers/Compaq%20S3%20Virge%20GX%20VRAM%20Addon%20Board.zip)
 
 <img src="https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/assets/25773768/e5838e84-2a3f-42c5-9570-433966f164b6" width=600>
+
 *Final PCB is slightly different from this photo thanks to various improvements*
 
 
