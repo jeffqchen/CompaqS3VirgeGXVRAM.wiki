@@ -19,12 +19,33 @@ I bought mine from [AliExpress](https://www.aliexpress.com/item/1005005662024816
 ## Socket
 - PLCC-32 socket, through hole version, post pitch 2.54mm - [Link](https://www.digikey.ca/en/products/detail/54020-32030LF/4292083)
 
-## Chips
+<img src="https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/assets/25773768/37c46d2e-f34d-4054-8bd2-39f3cd7da78f" width=400>
+
+
+## Chips & Components
 - [2x] 128K x 32bit x 2 Banks 100MHz SGRAM.
   - I chose the KM4132G271BQ-10. There are other choices such as the MB81G83222-010.
+- [16x] 0.1uF, 6.3V SMD ceramic capacitor. Imperial 0603 size.
+
+
+# Prepare The Parts
+
+For the male pin header, you need to make sure the pin 46 on row 3, column 6 is snipped on the mating side. Otherwise the connector won't be able to go in. You can go in with a pair of side cutter, or use a syringe need to rock it back and forth and fatigue it.
+
+For the PLCC-32 socket, check the bottom of the socket. if there is any support sticking out that makes the socket body sit taller, cut it flush with a side cutter, since the socket has a good chance of interfering too much with some SMD components on the vide card itself.
 
 # Building
 
 Pay attention to the silkscreen and solder components on the correct side of the PCB.
 
 All connectors and socket are on the [Inside] of the board.
+
+You can start by soldering on the RAM chips and the SMD capacitors around them. These RAM chips are drag-solder friendly, so it wouldn't hurt to take this as a chance to practice.
+
+Inserting the pin header connectors into the connectors on the video card. Then lay the PCB onto the pins. Solder the corners of the pin headers while pressing down on it to make sure the PCB is snug. Then proceed to solder all the rest of the pins. Due to the fine pitch of the pin header, it's possible to make bridges. Make sure you double check the work before testing.
+
+*Do not attempt to remove the board from the video card without soldering a lot of the pins, as you might end up pulling the soldered pins out of the female connector.*
+
+## Optional BIOS Socket
+
+Remove the add-on board with the soldered pin header connectors, flip it over and seat the PLCC-32 socket into the [Inside] in the correct orientation. Install the add-on board again with the socket in place, press it down and make sure the board is as level as possible, then solder in the PLCC socket.
