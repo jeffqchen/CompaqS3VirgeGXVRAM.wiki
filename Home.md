@@ -1,6 +1,6 @@
 # VRAM Expansion Board for the Compaq S3 Virge GX Video Card
 
-<img src="/Pics/main.jpg" width=600>
+![main](https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/assets/25773768/db1a692e-89a7-409e-b79a-939278d3bee3)
 
 The Compaq S3 Virge GX video card comes with 2MB of VRAM onboard, and a dual pin header interface for an add-on board to upgrade up to 4MB VRAM in total.
 
