@@ -16,7 +16,7 @@ During the mapping process, I noticed the BIOS chip also sits on the data bus, w
 
 # Pinout
 
-Pin number goes from top to bottom, left to right.
+Pin number goes from left to right, and top to bottom.
 
 I used a two-part format to remind myself how signals went from the chipset to the RAM chips:
 <chip pin>-<RAM pin>
@@ -77,3 +77,15 @@ In order to connect the optional BIOS, I used pin 39 and 80, which were NC, as t
 | 18  | PD31-DQ31  | 38  | GND           | 58  | PD16-DQ16  | 78  | PD17-DQ17     |
 | 19  | GND        | 39  | NC (BIOS CE#) | 59  | 3V3-L      | 79  | GND           |
 | 20  | 3V3-L      | 40  | GND           | 60  | 8K3V3-LCKE | 80  | NC (BIOS OE#) |
+
+## BIOS Chip
+
+The BIOS chip is an AMTEL AT27LV512A OTP EPROM. This chip has a strangely shifted pinout compared to the most commonly found flash/EEPROM chips available nowadays.
+
+The address and data pins of the BIOS chip are all connected to the PD lines on the chipset, and controlled by extra CE# and OE# signals.
+
+A0 to A15: PD0 to PD15
+D0 to D7: PD16 to PD23
+CE#
+OE#
+WE# (pulled to Vcc)
