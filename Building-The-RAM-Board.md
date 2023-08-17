@@ -1,0 +1,26 @@
+The RAM board is simple - it contains 2MB of SGRAM, as well as a PLCC-32 socket for a modern flash/EEPROM chip.
+
+# Parts
+- PCB (4-layer, 1.6mm) - [Gerber File]
+(https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/blob/main/KiCAD/gerbers/Compaq%20S3%20Virge%20GX%20VRAM%20Addon%20Board.zip)
+
+## Connectors
+- Top pin Header: 20x4 Pin Header, Female, 2mm pitched. Plastic part has a height of 6.34mm
+- Bottom pin header: 20x4 Pin Header, Male, 2mm pitched.
+
+<img src="https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/assets/25773768/b2648bc6-42f4-47e1-a514-b2aa411e2f05" width=400><img src="https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/assets/25773768/a10f6a3c-cba8-44ef-88cc-e076555b7950" width=400>
+
+I bought mine from [AliExpress](https://www.aliexpress.com/item/1005005662024816.html). These are 4x30 so I had to trim them to 4x20. For the female connector, pluck out the pins on the 21th column with a pair of pliers and cut the plastic on that column with a sharp blade or side cutter.
+
+## Socket
+- PLCC-32 socket, through hole version.
+
+## Chips
+- [2x] 128K x 32bit x 2 Banks 100MHz SGRAM.
+  - I chose the KM4132G271BQ-10. There are other choices such as the MB81G83222-010.
+
+# Building
+
+Pay attention to the silkscreen and solder components on the correct side of the PCB.
+
+All connectors and socket are on the [Inside] of the board.
