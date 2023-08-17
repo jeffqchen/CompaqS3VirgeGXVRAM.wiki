@@ -82,6 +82,11 @@ In order to connect the optional BIOS, I used pin 39 and 80, which were NC, as t
 
 The BIOS chip is an AMTEL AT27LV512A OTP EPROM. This chip has a strangely shifted pinout compared to the most commonly found flash/EEPROM chips available nowadays.
 
+<img src="https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/assets/25773768/b0a3bbc6-8ec6-40e4-9c51-1a8fe11324fb" width=400>
+
+*AT27LV512A on the outside, SST39VF010 on the inside*
+
+
 The address and data pins of the BIOS chip are all connected to the PD lines on the chipset, and controlled by extra CE# and OE# signals.
 
 A0 to A15: PD0 to PD15
