@@ -12,6 +12,8 @@ The Virge uses RAS0 and RAS1 lines to select different halves of the supported V
 
 The pin headers is a mirror of the signals going to the onboard RAM banks, except for the CS signal. I still had to painstakingly map it out in order to be able to move forward.
 
+During the mapping process, I noticed the BIOS chip also sits on the data bus, with the extra CE# and OE# pins to control its behavior.
+
 # Pinout
 
 Pin number goes from top to bottom, left to right.
