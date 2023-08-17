@@ -1,4 +1,4 @@
-# Intro
+# Introduction
 
 The Compaq S3 Virge GX uses the S3 Virge GX 86C385 chipset. This chipset does not have any datasheet available, but its earlier sibling, the S3 Virge 86C375, has its full datasheet available online.
 
