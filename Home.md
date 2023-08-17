@@ -1,4 +1,4 @@
-# VRAM Expansion Board for the Compaq S3 Virge GX Video Card
+# Welcome!
 
 ![main](https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/assets/25773768/db1a692e-89a7-409e-b79a-939278d3bee3)
 
