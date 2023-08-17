@@ -10,9 +10,9 @@ The Virge GX, exactly like the Virge, uses a 10-bit address bus and a 64bit-wide
 
 The Virge uses RAS0 and RAS1 lines to select different halves of the supported VRAM space (0-2MB v.s. 2-4MB). However with the GX, this was changed. The GX uses pin 177 and 196 for the respective memory spaces and connect to the CS# line on the actual ram chips. Pin 177 and 196 were both marked N/C on the datasheet of the Virge, so you might be able to imagine the mystery and confusion.
 
-The pin headers is a mirror of the signals going to the onboard RAM banks, except for the CS signal. I still had to painstakingly map it out in order to be able to move forward.
+The pin headers mirror the signals going to the onboard RAM banks, except for the CS signal. I still had to painstakingly map it out in order to be able to move forward.
 
-During the mapping process, I noticed the BIOS chip also sits on the data bus, with the extra CE# and OE# pins to control its behavior.
+During the mapping process, I noticed the BIOS chip also sits on the data bus, with the extra CE# and OE# pins to control its behavior. This made it possible to add a BIOS socket on the add-on board with only two extra lines that need to be bodged to the bottom connector.
 
 # Pinout
 
