@@ -44,8 +44,20 @@ You can start by soldering on the RAM chips and the SMD capacitors around them. 
 
 Inserting the pin header connectors into the connectors on the video card. Then lay the PCB onto the pins. Solder the corners of the pin headers while pressing down on it to make sure the PCB is snug. Then proceed to solder all the rest of the pins. Due to the fine pitch of the pin header, it's possible to make bridges. Make sure you double check the work before testing.
 
-*Do not attempt to remove the board from the video card without soldering a lot of the pins, as you might end up pulling the soldered pins out of the female connector.*
+*Do NOT attempt to remove the board from the video card without soldering a lot of the pins, as you might end up pulling the few soldered pins out of the female connector. It'll be a hassle to reseat the pulled pins back in.*
 
 ## Optional BIOS Socket
 
 Remove the add-on board with the soldered pin header connectors, flip it over and seat the PLCC-32 socket into the [Inside] in the correct orientation. Install the add-on board again with the socket in place, press it down and make sure the board is as level as possible, then solder in the PLCC socket.
+
+### Connect CE# & OE# On The Card
+
+![bios_jumpers](https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/assets/25773768/d347a9d4-51fd-4bb3-977b-4f64da0050ea)
+
+Solder two wires to the bottom pin header and two points on the video card as shown above. The add-on board also has a helper indicator just in case.
+
+#### Disable Original BIOS
+
+You must remove or disable the original BIOS chip before you can use your own. I suggest cutting the OE# line to the original chip and solder a jumper wire to Vcc to make sure it doesn't output anything.
+
+![QQ20230817-131937](https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/assets/25773768/424f36bb-54ee-4647-b8a3-4896fba1bcf2)
