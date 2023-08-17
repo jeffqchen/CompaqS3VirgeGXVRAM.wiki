@@ -17,7 +17,7 @@ The RAM board is simple - it contains 2MB of SGRAM, as well as a PLCC-32 socket 
 I bought mine from [AliExpress](https://www.aliexpress.com/item/1005005662024816.html). These are 4x30 so I had to trim them to 4x20. For the female connector, pluck out the pins on the 21th column with a pair of pliers and cut the plastic on that column with a sharp blade or side cutter.
 
 ## Socket
-- PLCC-32 socket, through hole version.
+- PLCC-32 socket, through hole version, post pitch 2.54mm - [Link](https://www.digikey.ca/en/products/detail/54020-32030LF/4292083)
 
 ## Chips
 - [2x] 128K x 32bit x 2 Banks 100MHz SGRAM.
