@@ -6,15 +6,17 @@ The Virge supports up to 4MB of EDO RAM, instead of the SGRAM used on this Virge
 
 # Signals & Pinout
 
-The Virge GX, exactly like the Virge, uses a 10-bit address bus and a 64bit-wide data bus. Two 32-bit SGRAM chips were used to consist one half of the supported memory space.
+The Virge GX, exactly like the Virge, uses a 10-bit address bus and a 64bit-wide data bus. Two 128K x 32-bit x 2 banks SGRAM chips were used to consist one half of the supported memory space.
 
 The Virge uses RAS0 and RAS1 lines to select different halves of the supported VRAM space (0-2MB v.s. 2-4MB). However with the GX, this was changed. The GX uses pin 177 and 196 for the respective memory spaces and connect to the CS# line on the actual ram chips. Pin 177 and 196 were both marked N/C on the datasheet of the Virge, so you might be able to imagine the mystery and confusion.
 
-## Pinout
+The pin headers is a mirror of the signals going to the onboard RAM banks, except for the CS signal. I still had to painstakingly map it out in order to be able to move forward.
+
+# Pinout
 
 Pin number goes from top to bottom, left to right.
 
-### Top Connector
+## Top Connector
 
 ![pin_top](https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/assets/25773768/aa7285ff-5af7-4738-b8df-5984558c60a1)
 
@@ -101,8 +103,11 @@ Pin number goes from top to bottom, left to right.
 | 79  | PD09-DQ09  |
 | 80  | GND        |
 
-### Bottom Connector
+## Bottom Connector
 
+In order to connect the optional BIOS, I used pin 39 and 80, which were NC, as the CE# and OE# signals.
+
+![pin_bottom](https://github.com/jeffqchen/CompaqS3VirgeGXVRAM/assets/25773768/513d9912-f3c8-45fb-99cb-842dcf61735b)
 
 | Pin | Definition    |
 |-----|---------------|
