@@ -89,8 +89,8 @@ The BIOS chip is an AMTEL AT27LV512A OTP EPROM. This chip has a strangely shifte
 
 The address and data pins of the BIOS chip are all connected to the PD lines on the chipset, and controlled by extra CE# and OE# signals.
 
-A0 to A15: PD0 to PD15
-D0 to D7: PD16 to PD23
-CE#
-OE#
-WE# (pulled to Vcc)
+- A0 to A15: PD0 to PD15
+- D0 to D7: PD16 to PD23
+- CE#
+- OE#
+- WE# (pulled to Vcc)
